@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@anypay/walletbot": "^1.9.0",
+    "@anypay/walletbot": "^1.10.1",
     "dotenv": "^16.4.5"
   }
 }
